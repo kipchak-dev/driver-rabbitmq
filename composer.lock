@@ -1080,16 +1080,16 @@
         },
         {
             "name": "kipchak/core",
-            "version": "3.28",
+            "version": "3.29",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/core.git",
-                "reference": "76252e95c03306a7d3e6d0f45cc9f7e21bfed2ba"
+                "reference": "f24c0107a4137768a0dca725f2949797642eb3c8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/core/zipball/76252e95c03306a7d3e6d0f45cc9f7e21bfed2ba",
-                "reference": "76252e95c03306a7d3e6d0f45cc9f7e21bfed2ba",
+                "url": "https://api.github.com/repos/kipchak-dev/core/zipball/f24c0107a4137768a0dca725f2949797642eb3c8",
+                "reference": "f24c0107a4137768a0dca725f2949797642eb3c8",
                 "shasum": ""
             },
             "require": {
@@ -1120,23 +1120,23 @@
                 "microservices"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/core/tree/3.28"
+                "source": "https://github.com/kipchak-dev/core/tree/3.29"
             },
-            "time": "2026-12-22T03:01:43+00:00",
-            "published-time": "2026-12-22T03:02:53+00:00"
+            "time": "2026-12-29T03:01:47+00:00",
+            "published-time": "2026-12-29T03:02:46+00:00"
         },
         {
             "name": "kipchak/driver-config",
-            "version": "1.41",
+            "version": "1.42",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/driver-config.git",
-                "reference": "0a8a85fe8cfc1db8e737c42b759edca8a36efdbc"
+                "reference": "f0180341f00846215b5779d9da5a0cfca8dbf68c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/driver-config/zipball/0a8a85fe8cfc1db8e737c42b759edca8a36efdbc",
-                "reference": "0a8a85fe8cfc1db8e737c42b759edca8a36efdbc",
+                "url": "https://api.github.com/repos/kipchak-dev/driver-config/zipball/f0180341f00846215b5779d9da5a0cfca8dbf68c",
+                "reference": "f0180341f00846215b5779d9da5a0cfca8dbf68c",
                 "shasum": ""
             },
             "require": {
@@ -1173,23 +1173,23 @@
                 "microservices"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/driver-config/tree/1.41"
+                "source": "https://github.com/kipchak-dev/driver-config/tree/1.42"
             },
-            "time": "2026-12-22T03:03:38+00:00",
-            "published-time": "2026-12-22T03:04:35+00:00"
+            "time": "2026-12-29T03:03:34+00:00",
+            "published-time": "2026-12-29T03:04:56+00:00"
         },
         {
             "name": "kipchak/driver-logger",
-            "version": "1.46",
+            "version": "1.47",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/driver-logger.git",
-                "reference": "370de526a894003bbe9ed288e2a99ae1d0ce6721"
+                "reference": "28f549794ead5be204f51ebb524967f11da5df83"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/driver-logger/zipball/370de526a894003bbe9ed288e2a99ae1d0ce6721",
-                "reference": "370de526a894003bbe9ed288e2a99ae1d0ce6721",
+                "url": "https://api.github.com/repos/kipchak-dev/driver-logger/zipball/28f549794ead5be204f51ebb524967f11da5df83",
+                "reference": "28f549794ead5be204f51ebb524967f11da5df83",
                 "shasum": ""
             },
             "require": {
@@ -1230,10 +1230,10 @@
                 "microservices"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/driver-logger/tree/1.46"
+                "source": "https://github.com/kipchak-dev/driver-logger/tree/1.47"
             },
-            "time": "2026-12-22T03:05:41+00:00",
-            "published-time": "2026-12-22T03:08:11+00:00"
+            "time": "2026-12-29T03:06:24+00:00",
+            "published-time": "2026-12-29T03:09:53+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -1484,11 +1484,11 @@
         },
         {
             "name": "mamluk/tavshan",
-            "version": "1.7",
+            "version": "1.7.1",
             "source": {
                 "type": "git",
                 "url": "https://1x.ax/mamluk/library/tavshan",
-                "reference": "62243ab124264a52f709cdee83d30299d69178d7"
+                "reference": "5384b4629305563beb6e7a997d2452c8f9904b22"
             },
             "require": {
                 "amphp/parallel": "^2.3",
@@ -1515,8 +1515,8 @@
                 "Rabbit MQ",
                 "queues"
             ],
-            "time": "2026-05-07T05:24:58+00:00",
-            "published-time": "2026-05-07T05:25:37+00:00"
+            "time": "2026-12-20T07:49:37+00:00",
+            "published-time": "2026-12-22T04:43:45+00:00"
         },
         {
             "name": "monolog/monolog",
@@ -3974,16 +3974,16 @@
         },
         {
             "name": "zircote/swagger-php",
-            "version": "6.20.4",
+            "version": "6.20.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zircote/swagger-php.git",
-                "reference": "52063c0fbcc4067c037c05c85378f0b954d099aa"
+                "reference": "cbd9d7b5d3d6cd83239ecddde103052842a2ccfb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zircote/swagger-php/zipball/52063c0fbcc4067c037c05c85378f0b954d099aa",
-                "reference": "52063c0fbcc4067c037c05c85378f0b954d099aa",
+                "url": "https://api.github.com/repos/zircote/swagger-php/zipball/cbd9d7b5d3d6cd83239ecddde103052842a2ccfb",
+                "reference": "cbd9d7b5d3d6cd83239ecddde103052842a2ccfb",
                 "shasum": ""
             },
             "require": {
@@ -4055,7 +4055,7 @@
             ],
             "support": {
                 "issues": "https://github.com/zircote/swagger-php/issues",
-                "source": "https://github.com/zircote/swagger-php/tree/6.20.4"
+                "source": "https://github.com/zircote/swagger-php/tree/6.20.5"
             },
             "funding": [
                 {
@@ -4063,8 +4063,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-11T21:52:50+00:00",
-            "published-time": "2026-11-11T21:56:14+00:00"
+            "time": "2026-12-29T00:52:50+00:00",
+            "published-time": "2026-12-29T00:55:09+00:00"
         }
     ],
     "packages-dev": [],
